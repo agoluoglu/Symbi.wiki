@@ -8,8 +8,12 @@ Symbi is an application that allows NYU students to learn new skills, accomplish
 
 Whether you want to learn yoga, cook, do homework, or even go grocery shopping, simply post that you are looking for buddies to do it with you. Other students will see this post on their feed and can connect with you, the poster, to meet up and get it done. Using Symbi, students simultaneously can accomplish tasks or try new activities and have opportunities to make friends in the real world based on similar needs and interests rather than appearances and digital personas. 
 
+## Demo Video
+[Symbi Demo Video](https://drive.google.com/file/d/1b--lR3IELamHYvChp8f-1jS-W5k04VoI/view?usp=sharing)
+
 ## Project Requirements & User Stories:
 [High Level Analysis](wiki/High-Level-Analysis)
+[High Level Design](wiki/High-Level-Design
 
 
 ***
